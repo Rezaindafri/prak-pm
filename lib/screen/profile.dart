@@ -72,14 +72,14 @@ class _ProfilePageState extends State<ProfilePage> {
                     ),
 
                     Text(
-                      "Kevin Namalo Sirait",
+                      "    Indafri Yahya",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                         fontSize: 16,
                       ),
                     ),
                     Text(
-                      "kevinnamalo@students.usu.ac.id",
+                      "RayzaNanganteng@students.usu.ac.id",
                       style: TextStyle(fontSize: 14),
                     ),
 
